@@ -1,12 +1,12 @@
 // All copy lives here so it can be reviewed in one place.
-// Capabilities are presented as proposed until confirmed as Northstar services.
+// Capabilities are presented as proposed until confirmed as Skyforge services.
 
-export const CONTACT_EMAIL = 'hello@northstar.example' // TODO: replace with the real Northstar inbox
+export const CONTACT_EMAIL = 'hello@skyforge.example' // TODO: replace with the real Skyforge inbox
 
 export const HERO = {
   eyebrow: 'Drones + ground robots for site inspection',
   title: ['Fly the site.', 'Walk the plant.', 'Know what changed.'],
-  body: 'Northstar runs survey drones and a four-legged inspection robot on one mission plan, then turns what they capture into maps, 3D models and a short list of things to fix.',
+  body: 'Skyforge runs survey drones and a four-legged inspection robot on one mission plan, then turns what they capture into maps, 3D models and a short list of things to fix.',
 }
 
 export const AERIAL_CAPS = [

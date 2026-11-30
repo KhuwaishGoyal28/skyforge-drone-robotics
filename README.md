@@ -1,8 +1,8 @@
-# Northstar
+# Skyforge
 
-Ad landing page for Northstar: survey drones and a four-legged inspection robot on one mission plan.
+Ad landing page for Skyforge: survey drones and a four-legged inspection robot on one mission plan.
 
-Live: https://northstar-seven-livid.vercel.app (open with `?theme=dark` or `?theme=light` to pick an edition)
+Live: https://skyforge-seven-livid.vercel.app (open with `?theme=dark` or `?theme=light` to pick an edition)
 
 ## What's on the page
 

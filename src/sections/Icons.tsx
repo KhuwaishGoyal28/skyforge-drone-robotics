@@ -62,7 +62,7 @@ export function CapIcon({ id }: { id: string }) {
   }
 }
 
-/** The Northstar mark: a four-point star with a compass ring. */
+/** The Skyforge mark: a four-point star with a compass ring. */
 export function Logo({ size = 26 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
@@ -106,7 +106,7 @@ export function StaticDroneArt() {
 
 export function StaticRobotArt() {
   return (
-    <svg viewBox="0 0 480 360" className="static-art" role="img" aria-label="Northstar four-legged ground unit">
+    <svg viewBox="0 0 480 360" className="static-art" role="img" aria-label="Skyforge four-legged ground unit">
       <ellipse cx="240" cy="300" rx="150" ry="16" fill="#000" opacity=".35" />
       <g stroke="#2a2f38" strokeWidth="16" strokeLinecap="round" fill="none">
         <path d="M168 196l-22 52 24 50" />

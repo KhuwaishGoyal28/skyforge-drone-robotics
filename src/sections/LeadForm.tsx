@@ -238,7 +238,7 @@ export function LeadForm({ variant = 'hero' }: { variant?: 'hero' | 'section' })
           </label>
           <label className="lead__consent">
             <input type="checkbox" checked={lead.consent} onChange={(e) => set({ consent: e.target.checked })} aria-invalid={!!errors.consent} />
-            <span>Northstar can contact me about this site. We only use your details to reply.</span>
+            <span>Skyforge can contact me about this site. We only use your details to reply.</span>
           </label>
           {errors.consent && <p className="lead__err">{errors.consent}</p>}
         </div>

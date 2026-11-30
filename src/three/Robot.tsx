@@ -22,7 +22,7 @@ const LEGS: { x: number; z: number; phase: number }[] = [
   { x: -0.19, z: -0.33, phase: 0 },
 ]
 
-/** Northstar ground unit — an original quadruped built from primitives (forward is +Z). */
+/** Skyforge ground unit — an original quadruped built from primitives (forward is +Z). */
 export const Robot = forwardRef<THREE.Group, Props>(function Robot({ gait, scan }, ref) {
   const body = useRef<THREE.Group>(null)
   const head = useRef<THREE.Group>(null)

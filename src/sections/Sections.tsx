@@ -34,9 +34,9 @@ export function Nav() {
   return (
     <header className={`nav ${solid ? 'is-solid' : ''} ${open ? 'is-open' : ''}`}>
       <div className="container nav__inner">
-        <a href="#top" className="brand" aria-label="Northstar home">
+        <a href="#top" className="brand" aria-label="Skyforge home">
           <Logo />
-          <span>Northstar</span>
+          <span>Skyforge</span>
         </a>
         <nav id="nav-menu" className="nav__links" aria-label="Primary">
           {NAV.map((n) => (
@@ -246,16 +246,16 @@ export function Footer() {
   return (
     <footer className="footer">
       <p className="footer__word" aria-hidden="true">
-        {'Northstar'.split('').map((ch, i) => (
+        {'Skyforge'.split('').map((ch, i) => (
           <span key={i} style={{ transitionDelay: `${i * 25}ms` }}>
             {ch}
           </span>
         ))}
       </p>
       <div className="container footer__inner">
-        <a href="#top" className="brand" aria-label="Northstar home">
+        <a href="#top" className="brand" aria-label="Skyforge home">
           <Logo size={22} />
-          <span>Northstar</span>
+          <span>Skyforge</span>
         </a>
         <nav aria-label="Footer">
           {NAV.map((n) => (
@@ -266,7 +266,7 @@ export function Footer() {
           <a href="#get-plan">Get a plan</a>
         </nav>
         <p className="fineprint">
-          Capabilities shown are proposed and subject to confirmation. 3D scenes and maps are illustrations, not real sites. © {new Date().getFullYear()} Northstar.
+          Capabilities shown are proposed and subject to confirmation. 3D scenes and maps are illustrations, not real sites. © {new Date().getFullYear()} Skyforge.
         </p>
         <p className="fineprint footer__credits">
           Photography from Unsplash by{' '}

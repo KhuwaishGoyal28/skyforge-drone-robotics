@@ -17,7 +17,7 @@ type Props = {
   explode?: { current: number }
 }
 
-/** Northstar survey quadcopter, built from primitives (forward is −Z). */
+/** Skyforge survey quadcopter, built from primitives (forward is −Z). */
 export const Drone = forwardRef<THREE.Group, Props>(function Drone({ spin, explode }, ref) {
   const props = useRef<(THREE.Group | null)[]>([])
   const discs = useRef<(THREE.Mesh | null)[]>([])

@@ -27,7 +27,7 @@ const skyFrag = /* glsl */ `
   }
 `
 
-/** North-star sprite: brand motif that sits ahead of the flight path. */
+/** Skyforge sprite: brand motif that sits ahead of the flight path. */
 function starTexture() {
   const s = 128
   const c = document.createElement('canvas')
